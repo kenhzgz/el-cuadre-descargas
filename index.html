@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00a968">
+  <meta name="description" content="El Cuadre: aplicación para gestionar productos, inventario, compras, ventas y caja. Tu negocio, bajo control.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="El Cuadre — Tu negocio, bajo control">
+  <meta property="og:description" content="Gestiona tu negocio de forma sencilla. Conoce El Cuadre y descarga la última versión.">
+  <meta property="og:image" content="assets/logo.svg">
+  <title>El Cuadre — Tu negocio, bajo control</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="El Cuadre, inicio">
+      <img src="assets/logo.svg" alt="" width="42" height="42">
+      <span>El Cuadre</span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="#funciones">Características</a>
+      <a href="#descarga">Descargar</a>
+      <a href="#versiones">Versiones</a>
+    </nav>
+    <a class="header-cta" href="#descarga">Obtener la app <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> GESTIÓN DE NEGOCIOS · ANDROID</div>
+        <h1>Tu negocio,<br><span>bajo control.</span></h1>
+        <p class="hero-text">Organiza tus productos, controla el inventario, registra compras y ventas y mantén tu caja al día. Todo desde una sola aplicación.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#descarga">Descargar El Cuadre <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#funciones">Conocer la aplicación <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span class="check">✓</span> Diseñada para trabajar sin conexión a Internet.</div>
+      </div>
+      <div class="hero-visual" aria-label="Presentación de la aplicación El Cuadre">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glow"></div>
+        <div class="phone">
+          <div class="phone-speaker"></div>
+          <div class="phone-screen">
+            <img src="assets/logo.svg" alt="Logo de El Cuadre" class="phone-logo">
+            <strong>El Cuadre</strong>
+            <span class="phone-tagline">Tu negocio, bajo control</span>
+            <div class="loading-line"><i></i></div>
+            <small>Gestión sencilla. Control total.</small>
+          </div>
+        </div>
+        <div class="floating-card card-inventory"><span class="float-icon">▦</span><span><b>Inventario</b><small>Todo organizado</small></span><span class="float-check">✓</span></div>
+        <div class="floating-card card-sales"><span class="float-icon">↗</span><span><b>Ventas</b><small>Registra y consulta</small></span><span class="float-check">✓</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Ventajas principales">
+      <div><span class="strip-icon">⌁</span><span><b>Sin conexión</b><small>Trabaja offline</small></span></div>
+      <div><span class="strip-icon">▣</span><span><b>Todo en uno</b><small>Tu negocio organizado</small></span></div>
+      <div><span class="strip-icon">◈</span><span><b>Fácil de usar</b><small>Control desde tu móvil</small></span></div>
+    </section>
+
+    <section class="features section" id="funciones">
+      <div class="section-heading">
+        <div class="eyebrow">HECHA PARA TU DÍA A DÍA</div>
+        <h2>Lo que necesitas,<br><span>en un solo lugar.</span></h2>
+        <p>Herramientas para llevar el control de las operaciones de tu negocio sin complicaciones.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">▦</div><h3>Productos e inventario</h3><p>Organiza tu catálogo, administra existencias y consulta los movimientos del inventario.</p></article>
+        <article class="feature-card"><div class="feature-icon">⇄</div><h3>Compras y proveedores</h3><p>Registra compras, vincula productos con proveedores y conserva un historial de operaciones.</p></article>
+        <article class="feature-card"><div class="feature-icon">🛒</div><h3>Ventas</h3><p>Agiliza el proceso de venta, gestiona el carrito y consulta las operaciones realizadas.</p></article>
+        <article class="feature-card"><div class="feature-icon">▤</div><h3>Control de caja</h3><p>Registra aperturas y cierres, revisa recaudaciones y consulta el historial de caja.</p></article>
+        <article class="feature-card"><div class="feature-icon">◷</div><h3>Historial y estadísticas</h3><p>Consulta información de tus operaciones para mantener una visión clara del negocio.</p></article>
+        <article class="feature-card"><div class="feature-icon">⌁</div><h3>Funcionamiento offline</h3><p>La aplicación funciona sin conexión. No necesitas Internet para gestionar tu negocio.</p></article>
+      </div>
+    </section>
+
+    <section class="download-section" id="descarga">
+      <div class="download-panel">
+        <div class="download-copy">
+          <div class="eyebrow eyebrow-light">DESCARGA OFICIAL</div>
+          <h2>Empieza a tener<br>tu negocio bajo control.</h2>
+          <p>Descarga El Cuadre para Android desde su publicación oficial en GitHub.</p>
+          <div class="release-meta"><span class="status-dot"></span><span id="release-status">Consultando la última versión…</span></div>
+          <a class="button button-white" id="download-button" href="https://github.com/kenhzgz/el-cuadre-descargas/releases/latest" aria-describedby="download-help">Ver descargas disponibles <span aria-hidden="true">↓</span></a>
+          <small id="download-help">El enlace se actualizará automáticamente cuando se publique una nueva versión.</small>
+        </div>
+        <div class="download-mark"><img src="assets/logo.svg" alt="El Cuadre"><span>EL CUADRE</span><small>ANDROID APP</small></div>
+      </div>
+    </section>
+
+    <section class="versions section" id="versiones">
+      <div class="section-heading compact">
+        <div class="eyebrow">SIEMPRE AL DÍA</div>
+        <h2>Versiones y novedades</h2>
+        <p>Consulta la última publicación y sus cambios.</p>
+      </div>
+      <article class="release-card" id="latest-release">
+        <div class="release-top"><span class="release-label">ÚLTIMA VERSIÓN</span><span class="release-version" id="release-version">Cargando…</span></div>
+        <h3 id="release-title">El Cuadre para Android</h3>
+        <p id="release-date">Las novedades de la aplicación aparecerán aquí cuando se publique una Release.</p>
+        <div class="release-notes" id="release-notes">Estamos conectando con las publicaciones oficiales de GitHub.</div>
+        <a class="text-link" id="release-link" href="https://github.com/kenhzgz/el-cuadre-descargas/releases" target="_blank" rel="noopener">Ver todas las versiones <span aria-hidden="true">→</span></a>
+      </article>
+    </section>
+
+    <section class="faq section">
+      <div class="section-heading compact"><div class="eyebrow">PREGUNTAS FRECUENTES</div><h2>¿Tienes dudas?</h2></div>
+      <div class="faq-list">
+        <details><summary>¿Necesito Internet para usar El Cuadre?</summary><p>No. El Cuadre está diseñada para funcionar sin conexión a Internet. La conexión solo puede ser necesaria para comunicarse con el desarrollador o realizar acciones que expresamente la requieran.</p></details>
+        <details><summary>¿Dónde descargo las actualizaciones?</summary><p>Desde esta página puedes acceder siempre a las publicaciones oficiales y descargar los archivos disponibles de cada versión.</p></details>
+        <details><summary>¿Cómo puedo contactar con el desarrollador?</summary><p>Puedes visitar el canal oficial de Telegram para conocer novedades y vías de contacto.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><img src="assets/logo.svg" alt="" width="34" height="34"><span>El Cuadre</span></a>
+    <p>Tu negocio, bajo control.</p>
+    <div class="footer-links"><a href="https://t.me/elcuadre" target="_blank" rel="noopener">Telegram</a><a href="https://github.com/kenhzgz/el-cuadre-descargas" target="_blank" rel="noopener">GitHub</a></div>
+    <small>© <span id="year"></span> El Cuadre. Todos los derechos reservados.</small>
+  </footer>
+</body>
+</html>
