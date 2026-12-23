@@ -1,0 +1,44 @@
+name: Publicar página en Surge
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: surge-deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    name: Publicar sitio estático
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # Las solicitudes de cambios reciben una vista previa.
+      # Solo las solicitudes originadas en este mismo repositorio reciben el secreto.
+      - name: Publicar vista previa
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: npx --yes surge@latest . el-cuadre.surge.sh --preview
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+
+      # Cada cambio enviado a main actualiza la página pública.
+      - name: Publicar página
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: npx --yes surge@latest . el-cuadre.surge.sh
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
